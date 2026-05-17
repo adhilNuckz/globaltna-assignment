@@ -1,0 +1,16 @@
+{
+  "name": "new-folder-(2)",
+  "version": "1.0.0",
+  "description": "A full-stack web app where clients can post service requests and providers can browse, accept, and work on them. Includes an admin panel for managing users and requests.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "playwright": "^1.60.0"
+  }
+}
